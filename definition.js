@@ -157,6 +157,6 @@ Blockly.Python['servo8chs360_write'] = function (block) {
   Blockly.Python.definitions_['import_servo8chs'] = 'from servo8chs import *';
   var value_output = Blockly.Python.valueToCode(block, 'speed', Blockly.Python.ORDER_ATOMIC);
   var dropdown_pin = block.getFieldValue('pin');
-  var code = "sv.set_servo("+ dropdown_pin + "," + value_output + ")\n";
+  var code = "sv.spin("+ dropdown_pin + "," + value_output + ")\n";
   return code;
 };
